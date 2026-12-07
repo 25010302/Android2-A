@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Weak14</string>
+    <string name="idStr">아이디</string>
+    <string name="passStr">비밀번호</string>
+    <string name="loginStr">로그인</string>
+    <string name="resultStr">저장된 프리퍼런스의 정보</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/system_settings"
+            android:checked="true"
+            android:title="시스템 Setting" />
+        <item
+            android:id="@+id/action_settings"
+            android:title="Setting" />
+    </group>
+</menu>
